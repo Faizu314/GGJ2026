@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d0d65303788838845a13c4abb8f0352d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308331
+  packageName: Simple Swipe Controller
+  packageVersion: 1.0
+  assetPath: Assets/TechJuego/SwipeController/Example1/Prefabs/SwipeAction.prefab
+  uploadId: 725241

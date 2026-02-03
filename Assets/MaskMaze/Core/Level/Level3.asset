@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d99423a1a88ca4321aa20e103ff01acd, type: 3}
+  m_Name: Level3
+  m_EditorClassIdentifier: 
+  Width: 4
+  Height: 5
+  ShiftCount: 3
+  StartingMask: 0
+  StartPos: {x: 0, y: 0}
+  TargetPos: {x: 2, y: 3}
+  Background: {fileID: -1955448553306655712, guid: ac3cd5003392148f483526b5f2437c9f, type: 3}
+  MaskA: {fileID: -8503385173064836416, guid: 0cc420d7911e8443a8812d116bcf7b41, type: 3}
+  MaskB: {fileID: -788621927982716891, guid: 6e94907916e2647e0ab44143d3692ca8, type: 3}
+  MaskButtonASprite: {fileID: 21300000, guid: 3dbb1629390a540dd80fcc865c238690, type: 3}
+  MaskButtonASpriteGreyed: {fileID: 21300000, guid: 7cdd6121677784b13a075002c9154cae, type: 3}
+  MaskButtonBSprite: {fileID: 21300000, guid: b9bdee71c3915476ebc1f52cef9d1382, type: 3}
+  MaskButtonBSpriteGreyed: {fileID: 21300000, guid: e68ac7e5faa5f4d18b9207dd24579955, type: 3}
+  HorizontalWalls:
+  - List: 010000000300000002000000030000000000000000000000
+  - List: 010000000100000002000000010000000000000000000000
+  - List: 010000000300000001000000010000000100000000000000
+  - List: 010000000100000003000000000000000000000000000000
+  VerticalWalls:
+  - List: 0100000000000000000000000000000000000000
+  - List: 0300000000000000020000000200000002000000
+  - List: 0200000003000000030000000300000000000000
+  - List: 0000000002000000020000000100000003000000
+  - List: 0100000001000000010000000100000001000000
+  Sprites:
+  - wallType: 0
+    Sprite: {fileID: 21300000, guid: b244547e4feeb4e048a69b77a43843f4, type: 3}
+  - wallType: 1
+    Sprite: {fileID: 21300000, guid: 39dd76a96c21b4438b946709fb1e2d86, type: 3}
+  - wallType: 2
+    Sprite: {fileID: 21300000, guid: 10dfba8142bbb4b0ebcdf79836774cea, type: 3}
+  - wallType: 3
+    Sprite: {fileID: 21300000, guid: e691064ea2ef549a19cab51bceee7ba0, type: 3}

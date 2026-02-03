@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 330cab95c678b274c98f0d9f0b36cd79
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308331
+  packageName: Simple Swipe Controller
+  packageVersion: 1.0
+  assetPath: Assets/TechJuego/SwipeController/Example1/Script/GetSwipeInput.cs
+  uploadId: 725241

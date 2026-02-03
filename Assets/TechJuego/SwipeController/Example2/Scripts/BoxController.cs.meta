@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 6b78837e1233caa44a239f526df22f7c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 308331
+  packageName: Simple Swipe Controller
+  packageVersion: 1.0
+  assetPath: Assets/TechJuego/SwipeController/Example2/Scripts/BoxController.cs
+  uploadId: 725241
